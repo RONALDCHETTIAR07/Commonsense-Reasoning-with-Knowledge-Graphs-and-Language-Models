@@ -1,0 +1,11 @@
+Head,Relation,Paper Expected,Model Generated
+PersonX votes for Y,xIntent,to give support, to vote for someone
+bread,ObjectUse,make french toast, eat for breakfast
+PersonX runs out of steam,xReact,tired, exhausted
+PersonX gets X's car repaired,xWant,to pay the bill / maintain the car, to get a new car
+PersonX adopts a cat,HinderedBy,being allergic to cats, PersonX is allergic to cats.
+popcorn bucket,ObjectUse,holding popcorn, hold popcorn
+PersonX exercises in the gym,isAfter,hits the showers, PersonX goes to the gym
+PersonX eats breakfast,xEffect,has more energy, PersonX is full
+PersonX helps PersonY,oReact,grateful, grateful
+PersonX studies hard,xWant,to pass the exam, to get good grades
